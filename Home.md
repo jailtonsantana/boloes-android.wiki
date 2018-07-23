@@ -1,4 +1,4 @@
-Welcome to the boloes-android wiki!
+Boloes Android Wiki!
 
 Criando uma aplicação Android para gerenciamento de bolões.
 Idéias/estórias de funcionalidades:
@@ -12,3 +12,4 @@ Idéias/estórias de funcionalidades:
 * Notificar os participantes da aposta realizada, enviando os jogos feitos
 * Registrar o resultado do jogo
 * Notificar os participantes do resultado do jogo
+* Exibir informações do tipo de jogo. Exemplo: escolhido a Mega Sena, exibir valores da apostas, range de números, probabilidades etc.
